@@ -69,7 +69,7 @@ export function Header() {
   return (
     <>
       <div className="overflow-hidden bg-ink text-[12.5px] font-medium text-white/85">
-        <div className="flex w-max animate-marquee gap-12 py-2">
+        <div className="marquee flex w-max animate-marquee gap-12 py-2">
           {[...OFFERS, ...OFFERS, ...OFFERS, ...OFFERS].map((o, i) => <span key={i} className="flex items-center gap-12">{o}<span className="text-white/30">•</span></span>)}
         </div>
       </div>

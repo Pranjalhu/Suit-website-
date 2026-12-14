@@ -52,3 +52,5 @@
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 @keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+/* Offer strip keeps scrolling even when the phone has "reduce animations" on (slow, gentle motion). */
+@media (prefers-reduced-motion: reduce) { .marquee { animation: marquee 30s linear infinite !important; } }
