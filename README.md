@@ -1,21 +1,29 @@
-# Premium VIP Collections — website
+# Premium VIP Collections — premiumvipcollections.com
 
-Static site (no database needed). Upload the folder contents to your web root, e.g. `/var/www/premiumvipcollections.com`.
+Women's suit store built with **Next.js 16 + React 19 + TypeScript + Tailwind CSS 4** (static export).
+The ready-to-serve website is in `site/` — nginx serves that folder. No database or Node needed on the server.
 
-## Edit store details / products
-Run on any machine with Python 3:
-1. Open `build.py` (kept with this package) → update `STORE` (email, address, city) and `PRODUCTS`.
-2. `python3 build.py` → regenerates the `site/` folder.
+## Live par update
+```bash
+cd /var/www/premiumvipcollections && git pull
+```
 
-## Real product photos
-Put photos in `assets/img/` and set `"images": ["assets/img/pvc-001-1.jpg", ...]` for that product in build.py (4–5 photos, portrait 4:5, ~1200×1500).
+## Product photos kaise lagayein (GitHub par, mobile se bhi)
+1. Repo me `public/products/<product-id>/` folder kholo (e.g. `public/products/pvc-001/`).
+2. **Add file → Upload files** se us suit ki 2–5 photos daalo, naam `1.jpg`, `2.jpg`, `3.jpg`… (pehli photo main photo banegi).
+   Photo khadi (portrait, 4:5), lagbhag 1200×1500, 500 KB se kam.
+3. Commit karo. GitHub Action apne-aap website build karke `site/` update kar dega (2–3 min, **Actions** tab me dikhega).
+4. VPS par `git pull`.
+
+Jis product me photo nahi hogi, uski jagah drawing dikhegi.
+
+## Naam, price, address badalna
+`lib/data.ts` → `STORE` (email, address, city) aur `PRODUCTS` (naam, price, MRP). Commit karte hi Action site rebuild kar dega.
+
+## Local build
+```bash
+npm ci && npm run build   # output -> site/
+```
 
 ## Payment gateway
-When the gateway is approved, connect it in `assets/js/app.js` → `startPayment(order)`.
-
-## VPS par lagana (nginx)
-```bash
-cd /var/www && git clone https://github.com/Pranjalhu/Suit-website-.git premiumvipcollections
-# nginx server block:  root /var/www/premiumvipcollections/site;  index index.html;  error_page 404 /404.html;
-# update:  cd /var/www/premiumvipcollections && git pull
-```
+Gateway approve hone par `app/checkout/page.tsx` → `startPayment()` me jodna hai.

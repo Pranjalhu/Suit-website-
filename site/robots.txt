@@ -1,5 +1,7 @@
-User-agent: *
+User-Agent: *
 Allow: /
-Disallow: /checkout.html
-Disallow: /cart.html
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /order-success/
+
 Sitemap: https://premiumvipcollections.com/sitemap.xml
