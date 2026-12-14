@@ -25,28 +25,28 @@ export default function Home() {
     <>
       {/* HERO */}
       <section className="relative overflow-hidden bg-gradient-to-b from-brand-soft to-white">
-        <div className="wrap grid items-center gap-10 py-10 md:grid-cols-[1fr_1.05fr] md:py-16 lg:py-20">
+        <div className="wrap grid items-center gap-8 pb-10 pt-7 md:grid-cols-[1fr_1.05fr] md:py-16 lg:py-20">
           <div>
             <p className="animate-rise inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-[13px] font-semibold text-brand shadow-sm">
               <span className="size-1.5 rounded-full bg-brand" /> Festive Edit 2026 is live
             </p>
-            <h1 className="h-display animate-rise mt-5 text-[44px] leading-[1.02] [animation-delay:.08s] sm:text-[56px] lg:text-[72px]">
+            <h1 className="h-display animate-rise mt-4 text-[40px] leading-[1.02] [animation-delay:.08s] sm:text-[56px] lg:text-[72px]">
               Suits you&apos;ll love<br /><span className="italic text-brand">wearing everywhere</span>
             </h1>
             <p className="animate-rise mt-5 max-w-md text-[16.5px] leading-7 text-ink/70 [animation-delay:.16s]">
               Anarkali, sharara, palazzo and Pakistani suits — all under {inr(999)}. Dispatched in {STORE.dispatch} with easy {STORE.returnDays}-day returns.
             </p>
-            <div className="animate-rise mt-8 flex flex-wrap gap-3 [animation-delay:.24s]">
-              <Link href="/shop/" className="btn btn-brand px-7">Shop the collection <ArrowRight className="size-4" /></Link>
-              <Link href="/shop/?max=499" className="btn btn-outline">Under ₹499</Link>
+            <div className="animate-rise mt-7 flex gap-2.5 [animation-delay:.24s] sm:gap-3">
+              <Link href="/shop/" className="btn btn-brand px-5 sm:px-7">Shop now <ArrowRight className="size-4" /></Link>
+              <Link href="/shop/?max=499" className="btn btn-outline px-5">Under ₹499</Link>
             </div>
-            <div className="animate-rise mt-9 flex flex-wrap gap-x-6 gap-y-3 text-[13.5px] font-medium text-ink/70 [animation-delay:.32s]">
+            <div className="animate-rise mt-7 flex flex-wrap gap-x-6 gap-y-3 max-sm:hidden text-[13.5px] font-medium text-ink/70 [animation-delay:.32s]">
               <span className="flex items-center gap-2"><Truck className="size-4 text-brand" /> Pan-India delivery</span>
               <span className="flex items-center gap-2"><RotateCcw className="size-4 text-brand" /> Easy returns</span>
               <span className="flex items-center gap-2"><ShieldCheck className="size-4 text-brand" /> Secure payment</span>
             </div>
           </div>
-          <div className="relative grid h-[420px] grid-cols-[1fr_1.25fr_1fr] items-end gap-3 sm:h-[520px] md:gap-4">
+          <div className="relative grid h-[340px] grid-cols-[1fr_1.25fr_1fr] items-end gap-2.5 sm:h-[520px] md:gap-4">
             {[heroL, heroM, heroR].map((p, i) => (
               <Link key={p.id} href={`/product/${p.id}/`} style={{ animationDelay: `${0.15 + i * 0.12}s` }}
                 className={`animate-rise group relative block overflow-hidden rounded-[28px] bg-white shadow-2xl shadow-brand/10 ${i === 1 ? "h-full" : "h-[78%]"}`}>

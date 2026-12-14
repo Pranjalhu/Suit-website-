@@ -11,8 +11,8 @@ export default function Contact() {
       <div className="mx-auto max-w-3xl px-4 pb-24">
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <a href={waLink()} className="rounded-3xl bg-surface p-6 transition hover:bg-brand-soft"><MessageCircle className="size-6 text-brand" /><b className="mt-3 block font-semibold">WhatsApp / Call</b><span className="text-[15px] text-ink/75">{STORE.phone}</span></a>
-          <div className="rounded-3xl bg-surface p-6"><Mail className="size-6 text-brand" /><b className="mt-3 block font-semibold">Email</b><span className="text-[15px] text-ink/75">{EMAIL}</span></div>
-          <div className="rounded-3xl bg-surface p-6"><MapPin className="size-6 text-brand" /><b className="mt-3 block font-semibold">Address</b><span className="text-[15px] text-ink/75">{ADDRESS}</span></div>
+          {STORE.email && <div className="rounded-3xl bg-surface p-6"><Mail className="size-6 text-brand" /><b className="mt-3 block font-semibold">Email</b><span className="text-[15px] text-ink/75">{EMAIL}</span></div>}
+          {STORE.address && <div className="rounded-3xl bg-surface p-6"><MapPin className="size-6 text-brand" /><b className="mt-3 block font-semibold">Address</b><span className="text-[15px] text-ink/75">{ADDRESS}</span></div>}
           <div className="rounded-3xl bg-surface p-6"><Clock className="size-6 text-brand" /><b className="mt-3 block font-semibold">Support hours</b><span className="text-[15px] text-ink/75">{STORE.hours}</span></div>
         </div>
         <p className="mt-5 text-[14.5px] text-ink/75"><b>Business name:</b> {STORE.name} · <b>Proprietor:</b> {STORE.owner}</p>

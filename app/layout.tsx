@@ -25,6 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
       </head>
       <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "OnlineStore", name: STORE.name, url: `https://${STORE.domain}/`, telephone: STORE.phone, founder: STORE.owner, ...(STORE.email ? { email: STORE.email } : {}) }) }} />
         <StoreProvider photos={getPhotos()}>
           <Header />
           <main className="min-h-[60vh]">{children}</main>

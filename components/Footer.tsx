@@ -19,7 +19,7 @@ export function Footer() {
           <Link href="/cancellation-policy/">Cancellation policy</Link><Link href="/size-guide/">Size guide</Link><Link href="/faq/">FAQs</Link></div>
         <div className={col}><p className="mb-1 text-sm font-bold text-white">Company</p>
           <Link href="/about/">About us</Link><Link href="/contact/">Contact us</Link><Link href="/privacy-policy/">Privacy policy</Link><Link href="/terms-and-conditions/">Terms & conditions</Link>
-          <div className="mt-3 grid gap-1 text-[13.5px] text-white/60"><a href={waLink()}>WhatsApp / Call: {STORE.phone}</a><span>{EMAIL}</span><span>{ADDRESS}</span></div></div>
+          <div className="mt-3 grid gap-1 text-[13.5px] text-white/60"><a href={waLink()}>WhatsApp / Call: {STORE.phone}</a>{STORE.email && <span>{EMAIL}</span>}{STORE.address && <span>{ADDRESS}</span>}</div></div>
       </div>
       <div className="wrap mt-12 flex flex-wrap justify-between gap-2 border-t border-white/10 pt-6 text-[13px] text-white/45">
         <span>© 2026 {STORE.name}. All rights reserved.</span><span>Owned & operated by {STORE.owner} (Proprietor)</span>
