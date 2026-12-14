@@ -71,6 +71,7 @@ export const PRODUCTS: Product[] = [
   p(18, "Ruby Red Festive Anarkali", "anarkali", "anarkali", "churidar", "zari", "Net & silk blend", ["#a4161a", "#d4af37", "#d1495b", "#a4161a"], 999, 2699, "Festive", "Wedding, reception", "Ruby red anarkali with dense zari-style work and a gold-bordered net dupatta."),
   p(19, "Sky Blue Cotton Daily Suit", "daily", "straight", "pant", "floral", "Cotton", ["#bfe0f2", "#2f6f9f", "#e8f4fb", "#e8f4fb"], 349, 899, "New", "Daily, college", "Light sky blue cotton suit with a small floral print — easy everyday comfort."),
   p(20, "Rust Bandhani Straight Suit", "straight", "straight", "pant", "bandhani", "Rayon", ["#b5512b", "#f3c969", "#f6d7c3", "#f6d7c3"], 599, 1499, undefined, "Festive, day events", "Rust bandhani print straight kurta with pants and a cream dupatta."),
+  p(21, "Sea Blue Organza Embroidered Suit Set", "straight", "straight", "pant", "floral", "Organza & silk blend", ["#7fb3b8", "#d98fa6", "#c9e4e6", "#7fb3b8"], 949, 2499, "Trending", "Festive, wedding guest, day functions", "Sea blue straight kurta with pink rose and silver-thread embroidery, matching pants and a scalloped organza dupatta. A complete ready-to-wear set."),
 ];
 
 export const byId = (id: string) => PRODUCTS.find((x) => x.id === id);

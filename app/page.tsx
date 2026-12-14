@@ -20,7 +20,7 @@ function SectionHead({ title, sub, href, cta = "View all" }: { title: string; su
 export default function Home() {
   const trending = PRODUCTS.filter((p) => p.tag === "Trending");
   const fresh = PRODUCTS.filter((p) => p.tag === "New");
-  const heroL = pick("pvc-013"), heroM = pick("pvc-001"), heroR = pick("pvc-004");
+  const heroL = pick("pvc-013"), heroM = pick("pvc-021"), heroR = pick("pvc-004");
   return (
     <>
       {/* HERO */}
