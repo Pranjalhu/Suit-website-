@@ -8,7 +8,7 @@ import { CATS, PRODUCTS, STORE, catLabel, inr, waLink } from "@/lib/data";
 import { ProductImage } from "./ProductImage";
 import { useStore } from "./store";
 
-const OFFERS = [`Free shipping above ${inr(STORE.freeShipAbove)}`, `${STORE.returnDays}-day easy returns`, "Secure online payments", "Suits starting at ₹349", `WhatsApp ${STORE.phone}`];
+const OFFERS = [["🔥", "Festive Sale is live — up to 60% off"], ["🚚", `Free shipping above ${inr(STORE.freeShipAbove)}`], ["✨", "Suits starting at just ₹349"], ["↩️", `${STORE.returnDays}-day easy returns`], ["🔒", "100% secure payments"], ["💬", `WhatsApp us: ${STORE.phone}`]];
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
@@ -68,9 +68,16 @@ export function Header() {
 
   return (
     <>
-      <div className="overflow-hidden bg-ink text-[12.5px] font-medium text-white/85">
-        <div className="marquee flex w-max animate-marquee gap-12 py-2">
-          {[...OFFERS, ...OFFERS, ...OFFERS, ...OFFERS].map((o, i) => <span key={i} className="flex items-center gap-12">{o}<span className="text-white/30">•</span></span>)}
+      <div className="group relative overflow-hidden bg-gradient-to-r from-[#5e0d25] via-[#8a1538] to-[#5e0d25] text-white">
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 bg-gradient-to-r from-[#5e0d25] to-transparent" /><div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-[#5e0d25] to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(110deg,transparent_35%,rgba(255,255,255,.12)_50%,transparent_65%)] bg-[length:250%_100%] animate-[shine_6s_linear_infinite]" />
+        <div className="marquee flex w-max animate-marquee items-center py-2.5 group-hover:[animation-play-state:paused]">
+          {[...OFFERS, ...OFFERS, ...OFFERS, ...OFFERS].map(([e, t], i) => (
+            <span key={i} className="flex items-center whitespace-nowrap text-[12.5px] font-semibold tracking-[.01em]">
+              <span className="mr-2 text-[14px] leading-none">{e}</span>{t}
+              <span className="mx-6 text-[11px] text-[#f3cf7a]">✦</span>
+            </span>
+          ))}
         </div>
       </div>
       <header className={`sticky top-0 z-40 bg-white/90 backdrop-blur-xl transition-shadow ${scrolled ? "shadow-[0_1px_0_var(--color-line),0_8px_24px_-12px_rgba(0,0,0,.12)]" : "shadow-[0_1px_0_var(--color-line)]"}`}>
