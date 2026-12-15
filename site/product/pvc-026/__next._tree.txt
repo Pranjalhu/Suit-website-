@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/0ljnqjxac9baf.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"pvc-026","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"product","h":262208,"c":"$Q2"}]]
+0:{"b":"LCsyYJHxr88YQKJ4Y9o_R","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

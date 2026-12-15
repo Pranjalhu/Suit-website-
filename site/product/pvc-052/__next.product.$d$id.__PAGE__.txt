@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0cdm3um0b4h2n.js"
+4:"/_next/static/chunks/3g499sv9urv92.js"
+5:"/_next/static/chunks/09g-ge3wmcw6z.js"
+6:"/_next/static/chunks/418kwp8rnqjtv.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:"/_next/static/chunks/1ojwo103w2ctj.js"
+10:I[48286,["$3","$4","$5","$6","$f"],"ProductView"]
+11:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5","$6"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5","$6"],"$17"]
+19:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Bottle Green Gold Embroidered Suit\",\"sku\":\"PVC-052\",\"description\":\"Bottle green straight kurta with gold paisley embroidery, matching pants and a green chiffon dupatta.\",\"material\":\"Chiffon\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Premium VIP Collections\"},\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"INR\",\"price\":899,\"availability\":\"https://schema.org/InStock\",\"url\":\"https://premiumvipcollections.com/product/pvc-052/\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Premium VIP Collections\"}}}"}}],["$","$L10",null,{"id":"pvc-052"}]],[["$","script","script-0",{"src":"/_next/static/chunks/1ojwo103w2ctj.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"id","t":"d","k":"pvc-052","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"product","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bottle Green Gold Embroidered Suit | Premium VIP Collections"}],["$","meta","1",{"name":"description","content":"Bottle Green Gold Embroidered Suit — Chiffon. Bottle green straight kurta with gold paisley embroidery, matching pants and a green chiffon dupatta."}],["$","meta","2",{"property":"og:title","content":"Bottle Green Gold Embroidered Suit | Premium VIP Collections"}],["$","meta","3",{"property":"og:description","content":"Bottle Green Gold Embroidered Suit — Chiffon. Bottle green straight kurta with gold paisley embroidery, matching pants and a green chiffon dupatta."}],["$","meta","4",{"property":"og:site_name","content":"Premium VIP Collections"}],["$","meta","5",{"property":"og:locale","content":"en_IN"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Bottle Green Gold Embroidered Suit | Premium VIP Collections"}],["$","meta","9",{"name":"twitter:description","content":"Bottle Green Gold Embroidered Suit — Chiffon. Bottle green straight kurta with gold paisley embroidery, matching pants and a green chiffon dupatta."}],["$","link","10",{"rel":"icon","href":"/favicon.svg"}],["$","$L19","11",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$b"}},"u":"$@1b","b":"LCsyYJHxr88YQKJ4Y9o_R"}
+13:null
+1b:true
+b:300
+b:C
+d:"$undefined"
+9:"$undefined"
+1a:"$undefined"
+14:"$undefined"
