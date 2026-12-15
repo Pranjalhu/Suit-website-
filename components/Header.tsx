@@ -71,9 +71,9 @@ export function Header() {
       <div className="group relative flex items-center overflow-hidden border-b border-[#f1d6e0] bg-[#fcf0f4] text-[#5e0d25]">
         <span className="relative z-20 ml-3 flex shrink-0 items-center rounded-md bg-[#8a1538] px-2.5 py-1 text-[11px] font-semibold tracking-[.08em] text-white">OFFER</span>
         <div className="pointer-events-none absolute inset-y-0 left-[78px] z-10 w-8 bg-gradient-to-r from-[#fcf0f4] to-transparent" /><div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-[#fcf0f4] to-transparent" />
-        <div className="marquee flex w-max animate-marquee items-center py-2.5 group-hover:[animation-play-state:paused]">
+        <div className="marquee flex w-max shrink-0 animate-marquee items-center py-2.5 group-hover:[animation-play-state:paused]">
           {[...OFFERS, ...OFFERS, ...OFFERS, ...OFFERS].map(([, t], i) => (
-            <span key={i} className="flex items-center whitespace-nowrap text-[12.5px] font-medium tracking-[.01em]">
+            <span key={i} className="flex shrink-0 items-center whitespace-nowrap text-[12.5px] font-medium tracking-[.01em]">
               {t}
               <span className="mx-6 text-[11px] text-[#b8892e]">✦</span>
             </span>
