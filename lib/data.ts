@@ -1,5 +1,7 @@
 // Store details and product catalogue. Edit here, then `npm run build`.
 
+// Set to true only after the real MRP of each suit is confirmed. Until then no fake "MRP" or "% OFF" is shown.
+export const STORE_SHOW_DISCOUNTS = false;
 export const STORE = {
   name: "Premium VIP Collections",
   domain: "premiumvipcollections.com",

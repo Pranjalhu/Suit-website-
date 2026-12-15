@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { Minus, Plus, ShoppingBag, Trash2 } from "lucide-react";
-import { byId, inr } from "@/lib/data";
+import { STORE_SHOW_DISCOUNTS, byId, inr } from "@/lib/data";
 import { ProductImage } from "@/components/ProductImage";
 import { Summary } from "@/components/Summary";
 import { totalsOf, useStore } from "@/components/store";
@@ -26,7 +26,7 @@ export default function Cart() {
               <Link href={`/product/${p.id}/`} className="aspect-[4/5] w-24 shrink-0 overflow-hidden rounded-2xl bg-surface md:w-28"><ProductImage p={p} /></Link>
               <div className="flex min-w-0 flex-1 flex-col">
                 <div className="flex justify-between gap-3"><Link href={`/product/${p.id}/`} className="font-semibold leading-snug">{p.name}</Link><b className="shrink-0">{inr(p.price * l.qty)}</b></div>
-                <p className="mt-1 text-[13.5px] text-muted">Size {l.size} · {p.fabric} · <s>{inr(p.mrp * l.qty)}</s></p>
+                <p className="mt-1 text-[13.5px] text-muted">Size {l.size} · {p.fabric} {STORE_SHOW_DISCOUNTS && <>· <s>{inr(p.mrp * l.qty)}</s></>}</p>
                 <div className="mt-auto flex items-center justify-between pt-3">
                   <div className="flex items-center rounded-full border border-line">
                     <button onClick={() => setQty(i, l.qty - 1)} className="grid size-10 place-items-center" aria-label="Decrease"><Minus className="size-4" /></button><span className="w-7 text-center text-sm font-semibold">{l.qty}</span><button onClick={() => setQty(i, l.qty + 1)} className="grid size-10 place-items-center" aria-label="Increase"><Plus className="size-4" /></button>

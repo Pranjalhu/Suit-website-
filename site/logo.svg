@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a1538"/>
+      <stop offset="1" stop-color="#5e0d25"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <circle cx="540" cy="540" r="420" fill="none" stroke="#b8892e" stroke-width="6"/>
+  <circle cx="540" cy="540" r="400" fill="none" stroke="#fcf0f4" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="540" y="520" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="230" font-weight="700" fill="#fcf0f4" letter-spacing="10">VIP</text>
+  <line x1="300" y1="590" x2="780" y2="590" stroke="#b8892e" stroke-width="4"/>
+  <text x="540" y="660" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="600" fill="#b8892e" letter-spacing="14">PREMIUM</text>
+  <text x="540" y="750" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#fcf0f4" fill-opacity="0.85" letter-spacing="8">COLLECTIONS</text>
+  <text x="540" y="850" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" fill="#fcf0f4" fill-opacity="0.7">✦ Women’s Suits ✦</text>
+</svg>

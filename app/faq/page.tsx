@@ -5,7 +5,8 @@ import { STORE, inr } from "@/lib/data";
 export const metadata: Metadata = { title: "FAQs", description: "Answers about orders, payments, delivery and returns." };
 const FAQS = [
   ["How do I place an order?", "Choose a suit, select your size and quantity, add it to your bag and go to checkout. Enter your delivery address, pay online and you'll get an order ID instantly."],
-  ["Which payment methods do you accept?", "UPI, debit and credit cards, net banking and wallets through a secure payment gateway. We never see or store your card details." + (STORE.cod ? " Cash on delivery is available on eligible orders." : "")],
+  ["Which payment methods do you accept?", "UPI, debit and credit cards, net banking and wallets, through a secure, RBI-authorised payment gateway. We never see or store your card details." + (STORE.cod ? " Cash on delivery is available on eligible orders." : "")],
+  ["How will I get my payment confirmation?", "Your payment confirmation and order ID are sent to you on WhatsApp once the payment is received. You can also check status on our Track order page."],
   ["How long does delivery take?", `Orders are dispatched within ${STORE.dispatch} and usually reach you in ${STORE.delivery}, depending on your PIN code.`],
   ["Is shipping free?", `Yes, on orders above ${inr(STORE.freeShipAbove)}. A flat ${inr(STORE.shipFee)} shipping charge applies below that.`],
   ["Can I return or exchange a suit?", `Yes, within ${STORE.returnDays} days of delivery if the product is unused, unwashed and has its tags. See our Return & refund policy for details.`],

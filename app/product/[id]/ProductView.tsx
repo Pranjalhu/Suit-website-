@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Fragment, useEffect, useRef, useState } from "react";
 import { ChevronDown, Heart, MapPin, Minus, Plus, RotateCcw, ShieldCheck, ShoppingBag, Truck } from "lucide-react";
-import { CUT, PRODUCTS, SET, STORE, WORK, byId, catLabel, inr, off } from "@/lib/data";
+import { CUT, PRODUCTS, SET, STORE, STORE_SHOW_DISCOUNTS, WORK, byId, catLabel, inr, off } from "@/lib/data";
 import { ProductImage, VIEW_NAMES, viewCount } from "@/components/ProductImage";
 import { ProductCard } from "@/components/ProductCard";
 import { useStore } from "@/components/store";
@@ -85,8 +85,8 @@ export function ProductView({ id }: { id: string }) {
           <p className="text-sm font-semibold text-brand">{catLabel(p.cat)}{p.tag ? ` · ${p.tag}` : ""}</p>
           <h1 className="h-display mt-1.5 text-[30px] leading-[1.1] md:text-[40px]">{p.name}</h1>
           <div className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <b className="text-[28px] font-bold">{inr(p.price)}</b><s className="text-[17px] text-muted">MRP {inr(p.mrp)}</s>
-            <span className="rounded-full bg-ok/10 px-2.5 py-0.5 text-[13px] font-bold text-ok">{off(p)}% OFF</span>
+            <b className="text-[28px] font-bold">{inr(p.price)}</b>{STORE_SHOW_DISCOUNTS && <s className="text-[17px] text-muted">MRP {inr(p.mrp)}</s>}
+            {STORE_SHOW_DISCOUNTS && <span className="rounded-full bg-ok/10 px-2.5 py-0.5 text-[13px] font-bold text-ok">{off(p)}% OFF</span>}
           </div>
           <p className="mt-1 text-[13px] font-medium text-muted">Inclusive of all taxes</p>
 

@@ -8,7 +8,7 @@ import { CATS, PRODUCTS, STORE, catLabel, inr, waLink } from "@/lib/data";
 import { ProductImage } from "./ProductImage";
 import { useStore } from "./store";
 
-const OFFERS = [["🔥", "Festive Sale is live — up to 60% off"], ["🚚", `Free shipping above ${inr(STORE.freeShipAbove)}`], ["✨", "Suits starting at just ₹349"], ["↩️", `${STORE.returnDays}-day easy returns`], ["🔒", "100% secure payments"], ["💬", `WhatsApp us: ${STORE.phone}`]];
+const OFFERS = [["🔥", "Festive Edit 2026 is live"], ["🚚", `Free shipping above ${inr(STORE.freeShipAbove)}`], ["✨", "Suits starting at just ₹349"], ["↩️", `${STORE.returnDays}-day easy returns`], ["🔒", "100% secure payments"], ["💬", `WhatsApp us: ${STORE.phone}`]];
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
