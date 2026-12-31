@@ -9,8 +9,8 @@ export const STORE = {
   whatsapp: "916353144262",
   phone: "+91 63531 44262",
   email: "", // e.g. support@premiumvipcollections.com
-  address: "", // full business address with PIN code
-  city: "", // city for legal jurisdiction
+  address: "Shop No. 12, Thakurdwara, Moradabad, Uttar Pradesh – 244601", // as on Udyam certificate
+  city: "Moradabad", // city for legal jurisdiction
   hours: "Monday to Saturday, 10:00 AM – 7:00 PM",
   freeShipAbove: 999,
   shipFee: 79,
@@ -19,7 +19,7 @@ export const STORE = {
   returnDays: 7,
   refundDays: "5–7 business days",
   cod: false,
-  updated: "14 December 2026",
+  updated: "31 December 2026",
 };
 
 export const ADDRESS = STORE.address || "Business address — to be added";
