@@ -8,7 +8,7 @@ export const STORE = {
   owner: "Uma",
   whatsapp: "916353144262",
   phone: "+91 63531 44262",
-  email: "", // e.g. support@premiumvipcollections.com
+  email: "premiumvipcollections@gmail.com",
   address: "Shop No. 12, Thakurdwara, Moradabad, Uttar Pradesh – 244601", // as on Udyam certificate
   city: "Moradabad", // city for legal jurisdiction
   hours: "Monday to Saturday, 10:00 AM – 7:00 PM",
