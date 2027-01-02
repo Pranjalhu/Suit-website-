@@ -7,6 +7,7 @@ import { STORE, byId, inr } from "@/lib/data";
 import { ProductImage } from "@/components/ProductImage";
 import { Summary } from "@/components/Summary";
 import { totalsOf, useStore, type Order } from "@/components/store";
+import { payWithCashfree } from "@/lib/pay";
 
 const STATES = ["Andhra Pradesh","Arunachal Pradesh","Assam","Bihar","Chhattisgarh","Goa","Gujarat","Haryana","Himachal Pradesh","Jharkhand","Karnataka","Kerala","Madhya Pradesh","Maharashtra","Manipur","Meghalaya","Mizoram","Nagaland","Odisha","Punjab","Rajasthan","Sikkim","Tamil Nadu","Telangana","Tripura","Uttar Pradesh","Uttarakhand","West Bengal","Andaman and Nicobar Islands","Chandigarh","Dadra and Nagar Haveli and Daman and Diu","Delhi","Jammu and Kashmir","Ladakh","Lakshadweep","Puducherry"];
 const RULES: [string, (v: string) => boolean, string][] = [
@@ -16,8 +17,6 @@ const RULES: [string, (v: string) => boolean, string][] = [
 ];
 const EMPTY = { name: "", mobile: "", email: "", line1: "", line2: "", landmark: "", pin: "", city: "", state: "" };
 
-/** Payment hook: when the payment gateway is approved, open its checkout here and mark the order paid after verification. */
-function startPayment(order: Order, go: (u: string) => void) { go(`/order-success/?id=${encodeURIComponent(order.id)}`); }
 
 export default function Checkout() {
   const { ready, cart, clear, saveOrder } = useStore();
@@ -35,7 +34,7 @@ export default function Checkout() {
     let val = e.target.value; if (k === "mobile") val = val.replace(/\D/g, "").slice(0, 10); if (k === "pin") val = val.replace(/\D/g, "").slice(0, 6);
     setV((o) => ({ ...o, [k]: val })); if (err[k]) setErr((o) => ({ ...o, [k]: "" }));
   };
-  const submit = (e: React.FormEvent) => {
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     const er: Record<string, string> = {};
     for (const [k, test, msg] of RULES) if (!test(v[k as keyof typeof v])) er[k] = msg;
@@ -48,7 +47,18 @@ export default function Checkout() {
     const d = new Date(), pad = (x: number) => String(x).padStart(2, "0");
     const id = `PVC${String(d.getFullYear()).slice(2)}${pad(d.getMonth() + 1)}${pad(d.getDate())}${Math.floor(1000 + Math.random() * 9000)}`;
     const order: Order = { id, at: d.toISOString(), items: cart.map((l) => ({ ...l, name: byId(l.id)!.name, price: byId(l.id)!.price })), totals: t, addr: v, pay, status: "placed", paid: false };
-    saveOrder(order); clear(); startPayment(order, router.push);
+    saveOrder(order);
+    if (pay === "online") {
+      try {
+        await payWithCashfree({ id, items: cart.map((l) => ({ id: l.id, qty: l.qty })), addr: v }, () => clear());
+      } catch (err) {
+        setBusy(false);
+        setErr((o) => ({ ...o, pay: (err as Error).message || "Payment could not be started. Please try again." }));
+      }
+      return;
+    }
+    clear();
+    router.push(`/order-success/?id=${encodeURIComponent(id)}`);
   };
   const F = ({ k, label, full, ...rest }: { k: keyof typeof EMPTY; label: string; full?: boolean } & React.InputHTMLAttributes<HTMLInputElement>) => (
     <label className={`label ${full ? "sm:col-span-2" : ""}`}>{label}<input name={k} value={v[k]} onChange={up(k)} className={`field ${err[k] ? "border-bad" : ""}`} {...rest} />{err[k] && <span className="text-[12.5px] font-semibold text-bad">{err[k]}</span>}</label>
@@ -80,7 +90,7 @@ export default function Checkout() {
         <div className="grid gap-4 lg:sticky lg:top-36">
           <div className="rounded-3xl border border-line p-5"><h2 className="mb-3 text-lg font-bold">Order summary</h2>
             {cart.map((l) => { const p = byId(l.id)!; return <div key={l.id + l.size} className="flex items-center gap-3 py-2"><span className="aspect-[4/5] w-12 shrink-0 overflow-hidden rounded-lg bg-surface"><ProductImage p={p} /></span><span className="min-w-0 flex-1 text-sm"><b className="block truncate font-semibold">{p.name}</b><span className="text-muted">Size {l.size} × {l.qty}</span></span><b className="text-sm">{inr(p.price * l.qty)}</b></div>; })}</div>
-          <Summary t={t}><button disabled={busy} className="btn btn-brand mt-5 h-14 w-full"><Lock className="size-4" /> Place order · {inr(t.total)}</button></Summary>
+          <Summary t={t}><button disabled={busy} className="btn btn-brand mt-5 h-14 w-full"><Lock className="size-4" /> {busy ? (pay === "online" ? "Starting secure payment…" : "Placing order…") : `${pay === "online" ? "Pay securely" : "Place order"} · ${inr(t.total)}`}</button>{err.pay && <p className="mt-3 text-center text-[13px] font-semibold text-bad">{err.pay}</p>}</Summary>
         </div>
       </form>
     </div>

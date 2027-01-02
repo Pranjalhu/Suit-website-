@@ -65,7 +65,7 @@ export function StoreProvider({ children, photos }: { children: ReactNode; photo
       if (on) toast("Removed from wishlist"); else toast("Saved to wishlist", "/wishlist/", "View");
     },
     orders: () => read<Order[]>("orders", []),
-    saveOrder: (o) => write("orders", [o, ...read<Order[]>("orders", [])].slice(0, 30)),
+    saveOrder: (o) => write("orders", [o, ...read<Order[]>("orders", []).filter((x) => x.id !== o.id)].slice(0, 30)),
     photosOf: (p) => photos[p.id] ?? [],
   }), [ready, cart, wish, photos, add, toast]);
 
