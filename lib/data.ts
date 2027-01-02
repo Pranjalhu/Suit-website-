@@ -53,7 +53,7 @@ const p = (
   colors: { base: c[0], accent: c[1], dupatta: c[2], bottom: c[3] }, price, mrp, tag, occasion, desc, sizes: SIZES });
 
 export const PRODUCTS: Product[] = [
-  p(1, "Powder Blue Chikan Straight Suit", "straight", "straight", "pant", "chikan", "Cotton", ["#a9cdeb", "#ffffff", "#eef6fc", "#a9cdeb"], 10, 1699, "New", "Day events, office", "Soft powder blue cotton kurta with white floral embroidery, matching pants and a light net dupatta with scalloped edges."),
+  p(1, "Powder Blue Chikan Straight Suit", "straight", "straight", "pant", "chikan", "Cotton", ["#a9cdeb", "#ffffff", "#eef6fc", "#a9cdeb"], 749, 1699, "New", "Day events, office", "Soft powder blue cotton kurta with white floral embroidery, matching pants and a light net dupatta with scalloped edges."),
   p(2, "Baby Pink Buta Straight Suit", "straight", "straight", "pant", "buta", "Cotton", ["#f7b6c8", "#d6336c", "#fde2ea", "#f7b6c8"], 649, 1499, undefined, "Daily, puja, day events", "Baby pink straight kurta with pink diamond buta embroidery and a scalloped hem, paired with matching pants."),
   p(3, "Lemon Floral Straight Suit", "straight", "straight", "pant", "floral", "Cotton", ["#fbf0a0", "#e07a9c", "#f8c9d8", "#fbf0a0"], 699, 1599, "Trending", "Haldi, mehendi, day events", "Lemon yellow straight kurta with multicolour floral embroidery and a pink floral printed dupatta."),
   p(4, "Rose Pink Gota Anarkali Set", "anarkali", "anarkali", "churidar", "gota", "Net", ["#f5a6c0", "#e83e8c", "#fcd5e2", "#f5a6c0"], 949, 2399, "Trending", "Wedding, sangeet, festive", "Rose pink anarkali with all-over gota-style floral work, a churidar and a sheer pink dupatta with embroidered border."),
